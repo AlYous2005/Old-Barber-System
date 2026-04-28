@@ -1,4 +1,8 @@
 const supabase = require('../config/supabase');
+const {
+  fetchActiveTimeBlocksForDate,
+  appointmentOverlapsAnyBlock,
+} = require('./barberTimeBlocksAvailability');
 
 const getDayOfWeek = (dateString) => {
   const date = new Date(dateString);
@@ -80,6 +84,11 @@ const createAppointment = async (appointmentData) => {
 
   if (appointmentStartMinutes < workStartMinutes || appointmentEndMinutes > workEndMinutes) {
     throw new Error('Appointment is outside working hours');
+  }
+
+  const timeBlocks = await fetchActiveTimeBlocksForDate(barber_id, appointment_date);
+  if (appointmentOverlapsAnyBlock(appointmentStartMinutes, appointmentEndMinutes, timeBlocks)) {
+    throw new Error('Selected time overlaps unavailable hours');
   }
 
   const appointment_end = minutesToTime(appointmentEndMinutes);

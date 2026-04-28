@@ -305,6 +305,55 @@ export const deleteBarberClosure = async (closureId) => {
   );
 };
 
+export const getBarberTimeBlocks = async (barberId) => {
+  return fetchJson(
+    `${API_BASE_URL}/barber-time-blocks/${barberId}`,
+    {},
+    'فشل في جلب فترات عدم التوفر'
+  );
+};
+
+export const createBarberTimeBlock = async (barberId, payload) => {
+  return fetchJson(
+    `${API_BASE_URL}/barber-time-blocks`,
+    {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        barber_id: barberId,
+        ...payload,
+      }),
+    },
+    'فشل في إضافة فترة عدم التوفر'
+  );
+};
+
+export const updateBarberTimeBlock = async (blockId, payload) => {
+  return fetchJson(
+    `${API_BASE_URL}/barber-time-blocks/${blockId}`,
+    {
+      method: 'PATCH',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(payload || {}),
+    },
+    'فشل في تعديل فترة عدم التوفر'
+  );
+};
+
+export const deleteBarberTimeBlock = async (blockId) => {
+  return fetchJson(
+    `${API_BASE_URL}/barber-time-blocks/${blockId}`,
+    {
+      method: 'DELETE',
+    },
+    'فشل في حذف فترة عدم التوفر'
+  );
+};
+
 export const getBarberSettings = async (barberId) => {
   return fetchJson(
     `${API_BASE_URL}/barber-settings/${barberId}`,

@@ -75,7 +75,7 @@ export function formatLiveAppointmentClock(now, startDate, endDate) {
     return { primary: 'انتهى', secondary: '' };
   }
   const ms = endDate - now;
-  return { primary: formatMsCountdown(ms), secondary: 'متبقٍ في الموعد' };
+  return { primary: formatMsCountdown(ms), secondary: '' };
 }
 
 function formatMsCountdown(ms) {

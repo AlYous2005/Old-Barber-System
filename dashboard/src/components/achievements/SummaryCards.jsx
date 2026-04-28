@@ -100,14 +100,20 @@ function SummaryCards({ summary, selectedMetric, onSelectMetric }) {
                   : isSelected
                     ? `0 16px 32px rgba(0,0,0,0.12), ${card.shadow}`
                     : card.shadow,
-              transform: animateIn ? finalTransform : 'translateY(24px)',
+              transform: animateIn ? finalTransform : 'translateY(20px)',
               opacity: animateIn ? 1 : 0,
-              transition:
-                'transform 0.45s ease, box-shadow 0.16s ease, outline 0.16s ease, opacity 0.45s ease',
+                           transition:
+                'transform 0.48s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.18s ease, outline 0.18s ease, opacity 0.45s ease, filter 0.18s ease',
               transitionDelay: `${index * 0.1}s`,
-              outline: isSelected ? '3px solid rgba(255,240,220,0.65)' : 'none',
+                            outline: isSelected ? "3px solid rgba(255,240,220,0.62)" : "none",
+              border: isSelected
+                ? "1px solid rgba(255,255,255,0.26)"
+                : "1px solid rgba(255,255,255,0.12)",
+              filter: isSelected ? "brightness(1.02) saturate(1.05)" : "none",
             }}
           >
+                        <span style={styles.cardSheen} aria-hidden />
+                                    {isSelected ? <span style={styles.cardActiveGlow} aria-hidden /> : null}
             <div style={styles.cardTopRow}>
               <span style={styles.cardIconWrap}>
                 <Icon size={20} strokeWidth={2.4} />
@@ -129,67 +135,95 @@ function SummaryCards({ summary, selectedMetric, onSelectMetric }) {
 
 const styles = {
   summaryGrid: {
-    display: 'flex',
-    flexWrap: 'wrap',
-    justifyContent: 'center',
-    gap: '18px',
-    marginBottom: '24px',
+    display: "grid",
+    gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
+    gap: "18px",
+    marginBottom: "28px",
+    alignItems: "stretch",
   },
 
-  summaryCard: {
-    border: 'none',
-    borderRadius: '28px',
-    padding: '22px',
-    textAlign: 'center',
-    color: '#ffffff',
-    position: 'relative',
-    overflow: 'hidden',
-    cursor: 'pointer',
-    flex: '1 1 220px',
-    maxWidth: '240px',
-    minWidth: '220px',
+    cardSheen: {
+    position: "absolute",
+    inset: 0,
+    background:
+      "linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.12) 24%, rgba(255,255,255,0.22) 38%, transparent 60%)",
+    transform: "translateX(-120%)",
+    animation: "summary-card-sheen 7.5s ease-in-out infinite",
+    pointerEvents: "none",
+  },
+
+  cardActiveGlow: {
+    position: "absolute",
+    inset: "-8%",
+    borderRadius: "34px",
+    background:
+      "radial-gradient(circle at center, rgba(255,255,255,0.18) 0%, rgba(255,255,255,0.08) 34%, transparent 68%)",
+    pointerEvents: "none",
+    animation: "summary-card-active-pulse 2.4s ease-in-out infinite",
+  },
+
+    summaryCard: {
+    border: "1px solid rgba(255,255,255,0.16)",
+    borderRadius: "30px",
+    padding: "22px",
+    textAlign: "center",
+    color: "#ffffff",
+    position: "relative",
+    overflow: "hidden",
+    cursor: "pointer",
+    minHeight: "188px",
+    width: "100%",
+    backdropFilter: "blur(10px)",
+    WebkitBackdropFilter: "blur(10px)",
+    isolation: "isolate",
   },
 
   cardTopRow: {
-    display: 'flex',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    marginBottom: '16px',
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginBottom: "18px",
   },
 
   cardIconWrap: {
-    width: '42px',
-    height: '42px',
-    borderRadius: '14px',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: 'rgba(255,255,255,0.18)',
-    color: '#ffffff',
+    width: "46px",
+    height: "46px",
+    borderRadius: "16px",
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    background:
+      "linear-gradient(145deg, rgba(255,255,255,0.24) 0%, rgba(255,255,255,0.12) 100%)",
+    color: "#ffffff",
+    boxShadow: "0 10px 22px rgba(0,0,0,0.12)",
   },
 
   cardMiniBadge: {
-    fontSize: '12px',
-    fontWeight: 'bold',
-    padding: '6px 10px',
-    borderRadius: '999px',
-    backgroundColor: 'rgba(255,255,255,0.18)',
-    color: '#ffffff',
+    fontSize: "12px",
+    fontWeight: 800,
+    padding: "7px 11px",
+    borderRadius: "999px",
+    backgroundColor: "rgba(255,255,255,0.16)",
+    color: "#ffffff",
+    border: "1px solid rgba(255,255,255,0.12)",
   },
 
   cardTitle: {
     margin: 0,
-    fontSize: '16px',
-    color: 'rgba(255,252,248,0.94)',
-    fontWeight: 600,
+    fontSize: "15px",
+    color: "rgba(255,252,248,0.92)",
+    fontWeight: 700,
+    lineHeight: 1.5,
   },
 
   cardNumber: {
-    margin: '14px 0 0 0',
-    fontSize: '36px',
-    fontWeight: 700,
-    color: '#ffffff',
-    letterSpacing: '0.5px',
+    margin: "16px 0 0 0",
+    fontSize: "42px",
+    fontWeight: 800,
+    color: "#ffffff",
+    letterSpacing: "0.02em",
+    lineHeight: 1,
+    textShadow: "0 10px 24px rgba(0,0,0,0.12)",
   },
 };
 

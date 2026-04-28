@@ -1,4 +1,8 @@
 const supabase = require('../config/supabase');
+const {
+  fetchActiveTimeBlocksForDate,
+  slotOverlapsAnyBlock,
+} = require('./barberTimeBlocksAvailability');
 
 const getDayOfWeek = (dateString) => {
   const date = new Date(dateString);
@@ -60,6 +64,8 @@ const getAvailableSlots = async (barberId, serviceId, date) => {
     return [];
   }
 
+  const timeBlocks = await fetchActiveTimeBlocksForDate(barberId, date);
+
   const { data: appointments, error: appointmentsError } = await supabase
     .from('appointments')
     .select('*')
@@ -99,6 +105,10 @@ const getAvailableSlots = async (barberId, serviceId, date) => {
         hasConflict = true;
         break;
       }
+    }
+
+    if (!hasConflict && slotOverlapsAnyBlock(slotStart, slotEnd, timeBlocks)) {
+      hasConflict = true;
     }
 
     if (!hasConflict) {

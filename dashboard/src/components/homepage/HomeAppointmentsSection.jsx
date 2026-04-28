@@ -1,4 +1,4 @@
-import AppointmentsList from './AppointmentsList';
+import AppointmentsList from "../appointments/AppointmentsList";
 
 function HomeAppointmentsSection({
   appointmentsRevealRef,
@@ -14,17 +14,14 @@ function HomeAppointmentsSection({
   onDismissFocus,
 }) {
   return (
-    <div
+    <section
       ref={appointmentsRevealRef}
       className={`reveal-on-scroll reveal-delay-3 ${
-        isVisible ? 'is-visible' : ''
+        isVisible ? "is-visible" : ""
       }`}
       style={wrapperStyle}
     >
-      <div
-        ref={appointmentsSectionRef}
-        style={appointmentsBlockStyle}
-      >
+      <div ref={appointmentsSectionRef} style={appointmentsBlockStyle}>
         <AppointmentsList
           appointments={appointments}
           onUpdateStatus={onUpdateStatus}
@@ -35,7 +32,7 @@ function HomeAppointmentsSection({
           onDismissFocus={onDismissFocus}
         />
       </div>
-    </div>
+    </section>
   );
 }
 

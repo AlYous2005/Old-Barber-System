@@ -4,6 +4,8 @@
   font-family: 'Poppins', system-ui, sans-serif;
 }
 
+@import "tailwindcss";
+
 :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -2013,14 +2015,25 @@ code {
 }
 
 .barber-refresh-rail {
+  /* عمود حلاق واحد: نفس ألوان الخطوط في كل الحالات (بدون تداخل طبقتين مختلفتين) */
+  --bpr-stripe-r: #b11f24;
+  --bpr-stripe-w: #ffffff;
+  --bpr-stripe-b: #1e4d9d;
+  --bpr-stripe-tile: 72px;
+  --bpr-stripe-angle: -55deg;
   width: 100%;
   display: block;
   padding: 0;
   margin: 0 0 16px 0;
   border: none;
   background: transparent;
-  cursor: pointer;
+  cursor: default;
   -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+.barber-refresh-rail--status {
+  pointer-events: none;
 }
 
 
@@ -2031,26 +2044,24 @@ code {
 }
 
 .barber-refresh-rail__shell {
-  width: min(100%, 460px);
+  width: min(100%, 500px);
   margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: center;
-  filter: drop-shadow(0 14px 24px rgba(44, 34, 28, 0.12));
+  filter:
+    drop-shadow(0 18px 30px rgba(44, 34, 28, 0.14))
+    drop-shadow(0 0 20px rgba(184, 119, 74, 0.08));
   transform-origin: center;
-  animation: barber-refresh-rail-hint 10s ease-in-out infinite;
+  animation: barber-refresh-rail-idle-float 11.5s ease-in-out infinite;
   transition:
-    transform 0.22s ease,
-    filter 0.22s ease;
+    transform 0.28s ease,
+    filter 0.28s ease;
   will-change: transform, filter;
 }
 
-.barber-refresh-rail:hover .barber-refresh-rail__shell {
-  filter: drop-shadow(0 18px 28px rgba(44, 34, 28, 0.16));
-}
-
-.barber-refresh-rail:active .barber-refresh-rail__shell {
-  transform: translateY(1px) scale(0.995);
+.barber-refresh-rail--status .barber-refresh-rail__shell {
+  transform: none;
 }
 
 .barber-refresh-rail.is-refreshing .barber-refresh-rail__shell {
@@ -2114,25 +2125,51 @@ code {
 .barber-refresh-rail__track {
   position: relative;
   flex: 1;
-  min-height: 52px;
-  margin-inline: -14px;
+  min-height: 56px;
+  margin-inline: -12px;
   border-radius: 999px;
   overflow: hidden;
-  border: 1px solid rgba(145, 145, 145, 0.22);
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(235, 235, 235, 0.97)),
-    repeating-linear-gradient(
-      -55deg,
-      #d91b1f 0 18px,
-      #ffffff 18px 36px,
-      #244fd3 36px 54px,
-      #ffffff 54px 72px
-    );
-  background-size: 100% 100%, 170px 100%;
-  background-position: center, 0 0;
+  border: 1px solid rgba(130, 120, 115, 0.18);
+  /* قاعدة معدنية هادئة فقط — الخطوط كلها في طبقة __liquid */
+  background: linear-gradient(
+    180deg,
+    #f7f3ef 0%,
+    #ebe4dd 45%,
+    #ddd4cb 100%
+  );
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.78),
-    inset 0 -4px 10px rgba(120, 120, 120, 0.12);
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -5px 12px rgba(100, 90, 82, 0.1),
+    0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+.barber-refresh-rail__ambient-glow {
+  position: absolute;
+  inset: -8% -1.5%;
+  border-radius: inherit;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 22% 50%, rgba(177, 31, 36, 0.12), transparent 30%),
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.1), transparent 26%),
+    radial-gradient(circle at 78% 50%, rgba(30, 77, 157, 0.12), transparent 30%);
+  opacity: 0.75;
+  filter: blur(9px);
+  pointer-events: none;
+}
+
+.barber-refresh-rail__glass {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.38) 0%,
+    rgba(255, 255, 255, 0.12) 20%,
+    rgba(255, 255, 255, 0.04) 50%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+  pointer-events: none;
 }
 
 .barber-refresh-rail__liquid {
@@ -2140,31 +2177,30 @@ code {
   inset: 0;
   border-radius: inherit;
   overflow: hidden;
-  background:
-    linear-gradient(
+  z-index: 0;
+  background: linear-gradient(
       180deg,
       rgba(255, 255, 255, 0.22) 0%,
-      rgba(255, 255, 255, 0.08) 26%,
-      rgba(0, 0, 0, 0.04) 100%
+      rgba(255, 255, 255, 0.06) 32%,
+      rgba(0, 0, 0, 0.03) 100%
     ),
     repeating-linear-gradient(
-      -55deg,
-      #da1d20 0 18px,
-      #fff7f7 18px 36px,
-      #2550d6 36px 54px,
-      #ffffff 54px 72px
+      var(--bpr-stripe-angle),
+      var(--bpr-stripe-r) 0 18px,
+      var(--bpr-stripe-w) 18px 36px,
+      var(--bpr-stripe-b) 36px 54px,
+      var(--bpr-stripe-w) 54px 72px
     );
-  background-size: 100% 100%, 180px 100%;
+  background-size: 100% 100%, var(--bpr-stripe-tile) 100%;
   background-position: center, 0 0;
-  transform: scaleX(0);
-  transform-origin: left center;
-  opacity: 0.98;
-  transition:
-  transform 0.92s cubic-bezier(0.16, 1, 0.3, 1),
-  opacity 0.26s ease,
-  filter 0.26s ease;
-  filter: saturate(1.04) brightness(1.02);
+  transform: scaleX(1);
+  transform-origin: center;
+  opacity: 0.99;
+  transition: transform 0.92s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.26s ease;
   pointer-events: none;
+  animation: barber-refresh-liquid-idle-flow 9.5s linear infinite;
+  /* بدون filter متحرك حتى يبقى الأحمر ثابتاً بصرياً */
+  filter: saturate(1.03);
 }
 
 .barber-refresh-rail__liquid::before,
@@ -2177,18 +2213,17 @@ code {
 }
 
 .barber-refresh-rail__liquid::before {
-  background:
-    linear-gradient(
-      90deg,
-      rgba(255, 255, 255, 0) 0%,
-      rgba(255, 255, 255, 0.14) 18%,
-      rgba(255, 255, 255, 0.34) 34%,
-      rgba(255, 255, 255, 0.12) 52%,
-      rgba(255, 255, 255, 0) 72%
-    );
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.12) 20%,
+    rgba(255, 255, 255, 0.22) 40%,
+    rgba(255, 255, 255, 0.1) 60%,
+    rgba(255, 255, 255, 0) 80%
+  );
   transform: translateX(-120%);
-  mix-blend-mode: screen;
-  opacity: 0.96;
+  opacity: 0.5;
+  mix-blend-mode: normal;
 }
 
 .barber-refresh-rail__liquid::after {
@@ -2208,18 +2243,19 @@ code {
 .barber-refresh-rail__shine {
   position: absolute;
   inset: 0;
+  z-index: 2;
   background: linear-gradient(
     105deg,
     transparent 0%,
     transparent 34%,
-    rgba(255, 255, 255, 0.52) 48%,
+    rgba(255, 255, 255, 0.5) 48%,
     transparent 62%,
     transparent 100%
   );
   transform: translateX(-120%);
-  animation: barber-refresh-rail-shine 6.8s ease-in-out infinite;
+  animation: barber-refresh-rail-shine 5.8s ease-in-out infinite;
   pointer-events: none;
-  opacity: 0.85;
+  opacity: 0.75;
 }
 
 .barber-refresh-rail.is-refreshing .barber-refresh-rail__shine {
@@ -2229,6 +2265,7 @@ code {
 .barber-refresh-rail__label {
   position: absolute;
   inset: 0;
+  z-index: 3;
   overflow: hidden;
 }
 
@@ -2258,6 +2295,10 @@ code {
   transform: translateY(0) scale(1);
 }
 
+.barber-refresh-rail--status .barber-refresh-rail__label-layer--default {
+  color: #4a3428;
+}
+
 .barber-refresh-rail.is-refreshing .barber-refresh-rail__label-layer--default,
 .barber-refresh-rail.is-success .barber-refresh-rail__label-layer--default {
   opacity: 0;
@@ -2280,31 +2321,62 @@ code {
   color: #166534;
 }
 
+.barber-refresh-rail.is-success .barber-refresh-rail__label-layer--success .barber-refresh-rail__icon {
+  color: #15803d;
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.4));
+}
+
 .barber-refresh-rail__icon {
-  opacity: 0.92;
+  flex-shrink: 0;
+  color: #2a1f19;
+  opacity: 1;
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.55));
+}
+
+.barber-refresh-rail__icon-surface {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  flex-shrink: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(248, 244, 240, 0.9) 100%
+  );
+  box-shadow:
+    0 1px 2px rgba(40, 30, 24, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(80, 60, 45, 0.1);
 }
 
 .barber-refresh-rail__icon--spinning {
+  transform-origin: center;
   animation: barber-refresh-icon-spin 0.9s linear infinite;
+}
+
+.barber-refresh-rail.is-refreshing .barber-refresh-rail__shell {
+  animation: barber-refresh-rail-refreshing-float 3.2s ease-in-out infinite;
 }
 
 .barber-refresh-rail.is-refreshing .barber-refresh-rail__liquid {
   transform: scaleX(1);
-  animation:
-    barber-refresh-liquid-flow 1.65s linear infinite,
-    barber-refresh-liquid-breathe 2.1s ease-in-out infinite;
+  animation: barber-refresh-liquid-flow 2.55s linear infinite;
+  filter: saturate(1.05) brightness(1.02);
 }
 
 .barber-refresh-rail.is-refreshing .barber-refresh-rail__liquid::before {
-  animation: barber-refresh-liquid-shine 1.45s ease-in-out infinite;
+  animation: barber-refresh-liquid-shine 2.2s ease-in-out infinite;
 }
 
 .barber-refresh-rail.is-refreshing .barber-refresh-rail__liquid::after {
-  animation: barber-refresh-liquid-wave 1.9s linear infinite;
+  animation: barber-refresh-liquid-wave 2.8s linear infinite;
 }
 
 .barber-refresh-rail.is-refreshing .barber-refresh-rail__cap::after {
-  animation: barber-refresh-cap-shine 1.35s ease-in-out infinite;
+  animation: barber-refresh-cap-shine 2.1s ease-in-out infinite;
 }
 
 .barber-refresh-rail.is-success .barber-refresh-rail__shell {
@@ -2314,10 +2386,10 @@ code {
 
 .barber-refresh-rail.is-success .barber-refresh-rail__track {
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.78),
+    inset 0 1px 0 rgba(255, 255, 255, 0.82),
     inset 0 -4px 10px rgba(120, 120, 120, 0.12),
-    0 0 0 2px rgba(34, 197, 94, 0.14),
-    0 0 22px rgba(34, 197, 94, 0.12);
+    0 0 0 2px rgba(34, 197, 94, 0.16),
+    0 0 28px rgba(34, 197, 94, 0.18);
 }
 
 .barber-refresh-rail.is-success .barber-refresh-rail__cap {
@@ -2342,6 +2414,32 @@ code {
   opacity: 0.4;
 }
 
+.barber-refresh-rail:not(.is-refreshing):not(.is-success):not(.is-cooling-down) .barber-refresh-rail__shell {
+  filter:
+    drop-shadow(0 18px 30px rgba(44, 34, 28, 0.14))
+    drop-shadow(0 0 16px rgba(59, 130, 246, 0.30))
+    drop-shadow(0 0 22px rgba(59, 130, 246, 0.16));
+}
+
+.barber-refresh-rail:not(.is-refreshing):not(.is-success):not(.is-cooling-down) .barber-refresh-rail__track {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.88),
+    inset 0 -5px 12px rgba(110, 110, 110, 0.12),
+    0 0 0 1px rgba(255,255,255,0.22),
+    0 0 0 2px rgba(59, 130, 246, 0.10),
+    0 0 22px rgba(59, 130, 246, 0.22),
+    0 0 40px rgba(59, 130, 246, 0.14);
+}
+
+.barber-refresh-rail:not(.is-refreshing):not(.is-success):not(.is-cooling-down) .barber-refresh-rail__ambient-glow {
+  background:
+    radial-gradient(circle at 18% 50%, rgba(59, 130, 246, 0.16), transparent 24%),
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.10), transparent 22%),
+    radial-gradient(circle at 82% 50%, rgba(96, 165, 250, 0.18), transparent 24%);
+  opacity: 1;
+  filter: blur(12px);
+}
+
 @keyframes barber-refresh-rail-hint {
   0%,
   84%,
@@ -2356,6 +2454,35 @@ code {
   }
   96% {
     transform: translateY(-1px) scale(1.01);
+  }
+}
+
+@keyframes barber-refresh-rail-idle-float {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-1px) scale(1.002);
+  }
+}
+
+@keyframes barber-refresh-liquid-idle-flow {
+  from {
+    background-position: center, 0 0;
+  }
+  to {
+    background-position: center, 72px 0;
+  }
+}
+
+@keyframes barber-refresh-liquid-idle-breathe {
+  0%,
+  100% {
+    filter: saturate(1.06) brightness(1.03);
+  }
+  50% {
+    filter: saturate(1.1) brightness(1.06);
   }
 }
 
@@ -2383,7 +2510,7 @@ code {
     background-position: center, 0 0;
   }
   to {
-    background-position: center, 170px 0;
+    background-position: center, 72px 0;
   }
 }
 
@@ -2406,7 +2533,7 @@ code {
     background-position: 0 0;
   }
   to {
-    background-position: 120px 0;
+    background-position: 72px 0;
   }
 }
 
@@ -2490,5 +2617,216 @@ code {
   .barber-refresh-rail__label-layer,
   .barber-refresh-rail__liquid {
     transition: none !important;
+  }
+}
+
+@keyframes timeline-card-sheen {
+  0%,
+  72% {
+    transform: translateX(-120%);
+    opacity: 0;
+  }
+  82% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(140%);
+    opacity: 0;
+  }
+}
+
+@keyframes summary-card-sheen {
+  0%,
+  78% {
+    transform: translateX(-120%);
+    opacity: 0;
+  }
+  86% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(140%);
+    opacity: 0;
+  }
+}
+
+@keyframes summary-card-active-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 900px) {
+  .reveal-on-scroll {
+    transform: translateY(18px);
+    filter: blur(5px);
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-content-shell {
+    padding-inline: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .reveal-on-scroll {
+    transform: translateY(16px);
+    filter: blur(4px);
+  }
+}
+
+.dashboard-app-root {
+  --home-glow-warm: rgba(184, 119, 74, 0.18);
+  --home-glow-soft: rgba(255, 210, 150, 0.12);
+  --home-card-radius: 30px;
+}
+
+@media (max-width: 768px) {
+  .dashboard-content-shell {
+    padding-bottom: max(26px, env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard-content-shell {
+    padding-bottom: max(30px, env(safe-area-inset-bottom));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-app-root * {
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard-app-root {
+    --home-card-radius: 26px;
+  }
+}
+
+@keyframes focused-card-sheen {
+  0%,
+  76% {
+    transform: translateX(-120%);
+    opacity: 0;
+  }
+  86% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(140%);
+    opacity: 0;
+  }
+}
+
+@keyframes barber-refresh-rail-refreshing-float {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+    filter:
+      drop-shadow(0 18px 30px rgba(44, 34, 28, 0.14))
+      drop-shadow(0 0 14px rgba(59, 130, 246, 0.18));
+  }
+  50% {
+    transform: translateY(-1px) scale(1.002);
+    filter:
+      drop-shadow(0 20px 34px rgba(44, 34, 28, 0.16))
+      drop-shadow(0 0 20px rgba(59, 130, 246, 0.22));
+  }
+}
+
+
+@keyframes timeline-live-dot {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 0.78;
+  }
+}
+
+@keyframes timeline-radar-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    filter: brightness(1);
+  }
+  50% {
+    transform: scale(1.06);
+    filter: brightness(1.06);
+  }
+}
+
+@keyframes timeline-radar-ring {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.72;
+  }
+  70% {
+    transform: scale(1.08);
+    opacity: 0.18;
+  }
+  100% {
+    transform: scale(1.14);
+    opacity: 0;
+  }
+}
+
+@keyframes timeline-mode-enter {
+  from {
+    opacity: 0;
+    transform: translateX(16px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes timeline-mode-exit {
+  from {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(-16px) scale(0.985);
+  }
+}
+
+/* Closures page: tab panel switch (aligns with dashboard premium motion) */
+@keyframes closures-tab-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.closures-tab-content {
+  animation: closures-tab-panel-in 0.52s cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: opacity, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .closures-tab-content {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    will-change: auto;
   }
 }

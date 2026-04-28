@@ -1,0 +1,229 @@
+Date : 2026-04-28 19:53:07
+Directory : c:\Users\yousef\OneDrive\Desktop\barber_system
+Total : 151 files,  28033 codes, 70 comments, 2765 blanks, all 30868 lines
+
+Languages
++----------------+------------+------------+------------+------------+------------+
+| language       | files      | code       | comment    | blank      | total      |
++----------------+------------+------------+------------+------------+------------+
+| JavaScript JSX |         64 |     11,613 |         18 |      1,053 |     12,684 |
+| JavaScript     |         73 |      8,615 |         37 |      1,336 |      9,988 |
+| JSON           |          5 |      5,055 |          0 |          4 |      5,059 |
+| PostCSS        |          2 |      2,659 |         10 |        348 |      3,017 |
+| MS SQL         |          2 |         34 |          5 |         10 |         49 |
+| XML            |          3 |         26 |          0 |          2 |         28 |
+| HTML           |          1 |         21 |          0 |          4 |         25 |
+| Markdown       |          1 |         10 |          0 |          8 |         18 |
++----------------+------------+------------+------------+------------+------------+
+
+Directories
++--------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                                     | files      | code       | comment    | blank      | total      |
++--------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                                        |        151 |     28,033 |         70 |      2,765 |     30,868 |
+| . (Files)                                                                                                                |          2 |      2,100 |          0 |          2 |      2,102 |
+| dashboard                                                                                                                |        108 |     22,662 |         47 |      2,132 |     24,841 |
+| dashboard (Files)                                                                                                        |          6 |      3,002 |          0 |         17 |      3,019 |
+| dashboard\public                                                                                                         |          3 |        227 |          3 |         38 |        268 |
+| dashboard\src                                                                                                            |         99 |     19,433 |         44 |      2,077 |     21,554 |
+| dashboard\src (Files)                                                                                                    |          5 |      3,910 |         14 |        515 |      4,439 |
+| dashboard\src\assets                                                                                                     |          2 |          2 |          0 |          1 |          3 |
+| dashboard\src\components                                                                                                 |         51 |      7,309 |          8 |        648 |      7,965 |
+| dashboard\src\components (Files)                                                                                         |          2 |      1,728 |          1 |        221 |      1,950 |
+| dashboard\src\components\achievements                                                                                    |         10 |        679 |          0 |         63 |        742 |
+| dashboard\src\components\appointments                                                                                    |          6 |        945 |          0 |         89 |      1,034 |
+| dashboard\src\components\closures                                                                                        |         10 |        974 |          0 |         69 |      1,043 |
+| dashboard\src\components\homepage                                                                                        |          5 |      1,322 |          6 |         74 |      1,402 |
+| dashboard\src\components\services                                                                                        |          5 |        572 |          0 |         45 |        617 |
+| dashboard\src\components\settings                                                                                        |          7 |        327 |          0 |         25 |        352 |
+| dashboard\src\components\shared                                                                                          |          2 |        185 |          1 |         15 |        201 |
+| dashboard\src\components\sidebar                                                                                         |          1 |        219 |          0 |         23 |        242 |
+| dashboard\src\components\working-hours                                                                                   |          3 |        358 |          0 |         24 |        382 |
+| dashboard\src\hooks                                                                                                      |         15 |      1,730 |          0 |        312 |      2,042 |
+| dashboard\src\hooks\achievements                                                                                         |          1 |         68 |          0 |         11 |         79 |
+| dashboard\src\hooks\appointments                                                                                         |          1 |         49 |          0 |         13 |         62 |
+| dashboard\src\hooks\closures                                                                                             |          2 |        448 |          0 |         76 |        524 |
+| dashboard\src\hooks\homepage                                                                                             |          5 |        142 |          0 |         33 |        175 |
+| dashboard\src\hooks\layout                                                                                               |          1 |        171 |          0 |         15 |        186 |
+| dashboard\src\hooks\services                                                                                             |          1 |        371 |          0 |         69 |        440 |
+| dashboard\src\hooks\settings                                                                                             |          3 |        311 |          0 |         65 |        376 |
+| dashboard\src\hooks\working-hours                                                                                        |          1 |        170 |          0 |         30 |        200 |
+| dashboard\src\pages                                                                                                      |         11 |      3,113 |          9 |        244 |      3,366 |
+| dashboard\src\services                                                                                                   |          1 |        430 |          1 |         46 |        477 |
+| dashboard\src\styles                                                                                                     |          8 |      2,703 |          0 |        273 |      2,976 |
+| dashboard\src\utils                                                                                                      |          6 |        236 |         12 |         38 |        286 |
+| dashboard\src\utils\achievements                                                                                         |          1 |         41 |          0 |          5 |         46 |
+| dashboard\src\utils\appointments                                                                                         |          1 |         95 |         12 |         12 |        119 |
+| dashboard\src\utils\closures                                                                                             |          1 |         13 |          0 |          3 |         16 |
+| dashboard\src\utils\homepage                                                                                             |          1 |         24 |          0 |          1 |         25 |
+| dashboard\src\utils\settings                                                                                             |          1 |         19 |          0 |          6 |         25 |
+| dashboard\src\utils\workingHours                                                                                         |          1 |         44 |          0 |         11 |         55 |
+| database                                                                                                                 |          2 |         34 |          5 |         10 |         49 |
+| scripts                                                                                                                  |          1 |          8 |          4 |          3 |         15 |
+| src                                                                                                                      |         38 |      3,229 |         14 |        618 |      3,861 |
+| src (Files)                                                                                                              |          2 |         55 |          3 |         12 |         70 |
+| src\config                                                                                                               |          1 |         11 |          0 |          5 |         16 |
+| src\controllers                                                                                                          |         11 |      1,184 |          0 |        202 |      1,386 |
+| src\jobs                                                                                                                 |          1 |         34 |          0 |          3 |         37 |
+| src\routes                                                                                                               |         12 |        338 |          0 |         78 |        416 |
+| src\services                                                                                                             |         10 |      1,538 |         11 |        307 |      1,856 |
+| src\utils                                                                                                                |          1 |         69 |          0 |         11 |         80 |
++--------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++--------------------------------------------------------------------------------------------------------------------------+----------------+------------+------------+------------+------------+
+| filename                                                                                                                 | language       | code       | comment    | blank      | total      |
++--------------------------------------------------------------------------------------------------------------------------+----------------+------------+------------+------------+------------+
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\README.md                                                       | Markdown       |         10 |          0 |          8 |         18 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\eslint.config.js                                                | JavaScript     |         28 |          0 |          2 |         30 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\index.html                                                      | HTML           |         21 |          0 |          4 |         25 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\package-lock.json                                               | JSON           |      2,896 |          0 |          1 |      2,897 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\package.json                                                    | JSON           |         31 |          0 |          1 |         32 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\public\icons.svg                                                | XML            |         24 |          0 |          1 |         25 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\public\manifest.json                                            | JSON           |         28 |          0 |          0 |         28 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\public\service-worker.js                                        | JavaScript     |        175 |          3 |         37 |        215 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\App.css                                                     | PostCSS        |        158 |          0 |         27 |        185 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\App.jsx                                                     | JavaScript JSX |      1,166 |          1 |        157 |      1,324 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\assets\react.svg                                            | XML            |          1 |          0 |          0 |          1 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\assets\vite.svg                                             | XML            |          1 |          0 |          1 |          2 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\authSession.js                                              | JavaScript     |         60 |          3 |          6 |         69 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\BarberPoleRefresh.jsx                            | JavaScript JSX |         66 |          0 |          7 |         73 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\BarberProfileModal.jsx                           | JavaScript JSX |      1,662 |          1 |        214 |      1,877 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\achievements\AchievementsAppointmentsSection.jsx | JavaScript JSX |         86 |          0 |          8 |         94 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\achievements\AchievementsFiltersCard.jsx         | JavaScript JSX |         76 |          0 |          6 |         82 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\achievements\AchievementsInsightsSection.jsx     | JavaScript JSX |         56 |          0 |          6 |         62 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\achievements\AchievementsSummaryGrid.jsx         | JavaScript JSX |         80 |          0 |          8 |         88 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\achievements\DayDatePickerField.jsx              | JavaScript JSX |         56 |          0 |          4 |         60 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\achievements\DistributionBar.jsx                 | JavaScript JSX |         24 |          0 |          3 |         27 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\achievements\FilterPillButton.jsx                | JavaScript JSX |         48 |          0 |          5 |         53 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\achievements\InsightCard.jsx                     | JavaScript JSX |         18 |          0 |          3 |         21 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\achievements\SummaryCards.jsx                    | JavaScript JSX |        212 |          0 |         18 |        230 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\achievements\SummaryMini.jsx                     | JavaScript JSX |         23 |          0 |          2 |         25 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\appointments\AppointmentsFilterBanner.jsx        | JavaScript JSX |         46 |          0 |          5 |         51 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\appointments\AppointmentsFocusOverlay.jsx        | JavaScript JSX |         23 |          0 |          2 |         25 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\appointments\AppointmentsList.jsx                | JavaScript JSX |        694 |          0 |         72 |        766 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\appointments\AppointmentsListsStack.jsx          | JavaScript JSX |         89 |          0 |          5 |         94 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\appointments\AppointmentsSectionIntro.jsx        | JavaScript JSX |         32 |          0 |          2 |         34 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\appointments\AppointmentsSubnav.jsx              | JavaScript JSX |         61 |          0 |          3 |         64 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\closures\AvailabilitySubnav.jsx                  | JavaScript JSX |         53 |          0 |          3 |         56 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\closures\ClosureAddCard.jsx                      | JavaScript JSX |         99 |          0 |          6 |        105 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\closures\ClosureDeleteConfirmModal.jsx           | JavaScript JSX |         51 |          0 |          5 |         56 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\closures\ClosureEditModal.jsx                    | JavaScript JSX |         99 |          0 |          8 |        107 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\closures\ClosuresHeader.jsx                      | JavaScript JSX |         28 |          0 |          3 |         31 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\closures\ClosuresListSection.jsx                 | JavaScript JSX |        100 |          0 |          8 |        108 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\closures\TimeBlockAddCard.jsx                    | JavaScript JSX |        183 |          0 |         10 |        193 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\closures\TimeBlockDeleteConfirmModal.jsx         | JavaScript JSX |         59 |          0 |          7 |         66 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\closures\TimeBlockEditModal.jsx                  | JavaScript JSX |        173 |          0 |         12 |        185 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\closures\TimeBlocksListSection.jsx               | JavaScript JSX |        129 |          0 |          7 |        136 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\homepage\AppointmentTimelineBar.jsx              | JavaScript JSX |      1,095 |          3 |         56 |      1,154 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\homepage\HomeAppointmentsSection.jsx             | JavaScript JSX |         37 |          0 |          2 |         39 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\homepage\HomeSummarySection.jsx                  | JavaScript JSX |         30 |          0 |          3 |         33 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\homepage\MarqueeText.jsx                         | JavaScript JSX |         93 |          3 |          9 |        105 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\homepage\SectionHeader.jsx                       | JavaScript JSX |         67 |          0 |          4 |         71 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\services\ServiceConfirmModal.jsx                 | JavaScript JSX |         79 |          0 |          7 |         86 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\services\ServiceEditModal.jsx                    | JavaScript JSX |        163 |          0 |         13 |        176 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\services\ServicesBanner.jsx                      | JavaScript JSX |         28 |          0 |          3 |         31 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\services\ServicesFormCard.jsx                    | JavaScript JSX |        167 |          0 |         12 |        179 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\services\ServicesGridSection.jsx                 | JavaScript JSX |        135 |          0 |         10 |        145 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\settings\SettingsActionsRow.jsx                  | JavaScript JSX |         62 |          0 |          3 |         65 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\settings\SettingsDataState.jsx                   | JavaScript JSX |         10 |          0 |          3 |         13 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\settings\SettingsIntroCard.jsx                   | JavaScript JSX |         28 |          0 |          3 |         31 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\settings\SettingsNotificationsCard.jsx           | JavaScript JSX |         88 |          0 |          4 |         92 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\settings\SettingsPageContent.jsx                 | JavaScript JSX |         75 |          0 |          7 |         82 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\settings\SettingsPageHeader.jsx                  | JavaScript JSX |         21 |          0 |          2 |         23 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\settings\SettingsTimingCard.jsx                  | JavaScript JSX |         43 |          0 |          3 |         46 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\shared\ErrorBoundary.jsx                         | JavaScript JSX |         57 |          1 |          6 |         64 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\shared\PageFeedbackAlerts.jsx                    | JavaScript JSX |        128 |          0 |          9 |        137 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\sidebar\Sidebar.jsx                              | JavaScript JSX |        219 |          0 |         23 |        242 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\working-hours\WorkingHoursDaysSection.jsx        | JavaScript JSX |        125 |          0 |         10 |        135 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\working-hours\WorkingHoursEditModal.jsx          | JavaScript JSX |        211 |          0 |         12 |        223 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\components\working-hours\WorkingHoursHeader.jsx             | JavaScript JSX |         22 |          0 |          2 |         24 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\achievements\useAchievementsSummary.js                | JavaScript     |         68 |          0 |         11 |         79 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\appointments\useAppointmentsPageData.js               | JavaScript     |         49 |          0 |         13 |         62 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\closures\useClosuresPageState.js                      | JavaScript     |        190 |          0 |         38 |        228 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\closures\useTimeBlocksPageState.js                    | JavaScript     |        258 |          0 |         38 |        296 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\homepage\useHomeAppointmentFocus.js                   | JavaScript     |         44 |          0 |         10 |         54 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\homepage\useHomeTimelineMode.js                       | JavaScript     |         21 |          0 |          7 |         28 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\homepage\useHomeTimelineProps.js                      | JavaScript     |         26 |          0 |          2 |         28 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\homepage\useIsMobileBreakpoint.js                     | JavaScript     |         13 |          0 |          5 |         18 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\homepage\useRevealOnScroll.js                         | JavaScript     |         38 |          0 |          9 |         47 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\layout\useSidebarState.js                             | JavaScript     |        171 |          0 |         15 |        186 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\services\useServicesPageState.js                      | JavaScript     |        371 |          0 |         69 |        440 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\settings\usePressableButtons.js                       | JavaScript     |         41 |          0 |          5 |         46 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\settings\useSettingsForm.js                           | JavaScript     |        102 |          0 |         21 |        123 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\settings\useSettingsNotifications.js                  | JavaScript     |        168 |          0 |         39 |        207 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\hooks\working-hours\useWorkingHoursPageState.js             | JavaScript     |        170 |          0 |         30 |        200 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\index.css                                                   | PostCSS        |      2,501 |         10 |        321 |      2,832 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\main.jsx                                                    | JavaScript JSX |         25 |          0 |          4 |         29 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\pages\AchievementsSummaryPage.jsx                           | JavaScript JSX |         76 |          0 |          8 |         84 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\pages\AppointmentsPage.jsx                                  | JavaScript JSX |         93 |          0 |          9 |        102 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\pages\AuthTransitionPage.jsx                                | JavaScript JSX |        531 |          0 |         21 |        552 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\pages\ClosuresPage.jsx                                      | JavaScript JSX |        189 |          0 |         17 |        206 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\pages\HomePage.jsx                                          | JavaScript JSX |        142 |          0 |         26 |        168 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\pages\LoginPage.jsx                                         | JavaScript JSX |        907 |          5 |         23 |        935 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\pages\LogoutTransitionPage.jsx                              | JavaScript JSX |        371 |          0 |         16 |        387 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\pages\ServicesPage.jsx                                      | JavaScript JSX |        143 |          0 |         14 |        157 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\pages\SettingsPage.jsx                                      | JavaScript JSX |         91 |          0 |         14 |        105 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\pages\SplashScreen.jsx                                      | JavaScript JSX |        485 |          4 |         86 |        575 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\pages\WorkingHoursPage.jsx                                  | JavaScript JSX |         85 |          0 |         10 |         95 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\services\dashboardApi.js                                    | JavaScript     |        430 |          1 |         46 |        477 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\styles\achievementsSummaryStyles.js                         | JavaScript     |        382 |          0 |          1 |        383 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\styles\appointmentsPageStyles.js                            | JavaScript     |        167 |          0 |         22 |        189 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\styles\closuresPageStyles.js                                | JavaScript     |        518 |          0 |         64 |        582 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\styles\homePageStyles.js                                    | JavaScript     |         29 |          0 |          1 |         30 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\styles\servicesPageStyles.js                                | JavaScript     |        445 |          0 |         55 |        500 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\styles\settingsPageStyles.js                                | JavaScript     |        233 |          0 |         30 |        263 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\styles\sidebarStyles.js                                     | JavaScript     |        416 |          0 |         37 |        453 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\styles\workingHoursPageStyles.js                            | JavaScript     |        513 |          0 |         63 |        576 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\utils\achievements\achievementsSummaryUtils.js              | JavaScript     |         41 |          0 |          5 |         46 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\utils\appointments\appointmentTimeline.js                   | JavaScript     |         95 |         12 |         12 |        119 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\utils\closures\timeBlockCopy.js                             | JavaScript     |         13 |          0 |          3 |         16 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\utils\homepage\homePageMetrics.js                           | JavaScript     |         24 |          0 |          1 |         25 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\utils\settings\settingsNotifications.js                     | JavaScript     |         19 |          0 |          6 |         25 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\src\utils\workingHours\workingHoursPageUtils.js                 | JavaScript     |         44 |          0 |         11 |         55 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\dashboard\vite.config.js                                                  | JavaScript     |         16 |          0 |          1 |         17 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\database\add_barber_auth_columns.sql                                      | MS SQL         |          9 |          3 |          5 |         17 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\database\barber_time_blocks.sql                                           | MS SQL         |         25 |          2 |          5 |         32 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\package-lock.json                                                         | JSON           |      2,068 |          0 |          1 |      2,069 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\package.json                                                              | JSON           |         32 |          0 |          1 |         33 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\scripts\hash-password.js                                                  | JavaScript     |          8 |          4 |          3 |         15 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\app.js                                                                | JavaScript     |         47 |          3 |          9 |         59 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\config\supabase.js                                                    | JavaScript     |         11 |          0 |          5 |         16 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\controllers\appointmentController.js                                  | JavaScript     |        352 |          0 |         66 |        418 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\controllers\authController.js                                         | JavaScript     |         27 |          0 |          5 |         32 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\controllers\availableSlotsController.js                               | JavaScript     |         25 |          0 |          5 |         30 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\controllers\barberClosuresController.js                               | JavaScript     |        173 |          0 |         28 |        201 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\controllers\barberController.js                                       | JavaScript     |         94 |          0 |         13 |        107 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\controllers\barberSettingsController.js                               | JavaScript     |         55 |          0 |         11 |         66 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\controllers\barberTimeBlocksController.js                             | JavaScript     |         88 |          0 |         13 |        101 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\controllers\dashboardController.js                                    | JavaScript     |        110 |          0 |         16 |        126 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\controllers\serviceController.js                                      | JavaScript     |        146 |          0 |         22 |        168 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\controllers\whatsappController.js                                     | JavaScript     |         36 |          0 |         11 |         47 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\controllers\workingHoursController.js                                 | JavaScript     |         78 |          0 |         12 |         90 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\jobs\scheduler.js                                                     | JavaScript     |         34 |          0 |          3 |         37 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\routes\appointmentRoutes.js                                           | JavaScript     |         25 |          0 |          4 |         29 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\routes\authRoutes.js                                                  | JavaScript     |          5 |          0 |          5 |         10 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\routes\availableSlotsRoutes.js                                        | JavaScript     |          5 |          0 |          3 |          8 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\routes\barberClosuresRoutes.js                                        | JavaScript     |          8 |          0 |          2 |         10 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\routes\barberRoutes.js                                                | JavaScript     |         15 |          0 |          4 |         19 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\routes\barberSettingsRoutes.js                                        | JavaScript     |          6 |          0 |          2 |          8 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\routes\barberTimeBlocksRoutes.js                                      | JavaScript     |          8 |          0 |          3 |         11 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\routes\dashboardRoutes.js                                             | JavaScript     |         13 |          0 |          3 |         16 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\routes\pushSubscriptionsRoutes.js                                     | JavaScript     |        219 |          0 |         40 |        259 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\routes\serviceRoutes.js                                               | JavaScript     |         13 |          0 |          6 |         19 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\routes\whatsappRoutes.js                                              | JavaScript     |          9 |          0 |          3 |         12 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\routes\workingHoursRoutes.js                                          | JavaScript     |         12 |          0 |          3 |         15 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\server.js                                                             | JavaScript     |          8 |          0 |          3 |         11 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\services\appointmentService.js                                        | JavaScript     |        371 |          1 |         73 |        445 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\services\authService.js                                               | JavaScript     |         70 |          2 |         14 |         86 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\services\availableSlotsService.js                                     | JavaScript     |         95 |          1 |         28 |        124 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\services\barberClosuresService.js                                     | JavaScript     |         69 |          0 |         16 |         85 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\services\barberSettingsService.js                                     | JavaScript     |         34 |          0 |          7 |         41 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\services\barberTimeBlocksAvailability.js                              | JavaScript     |         76 |          5 |         15 |         96 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\services\barberTimeBlocksService.js                                   | JavaScript     |        163 |          0 |         26 |        189 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\services\dashboardService.js                                          | JavaScript     |        426 |          0 |         73 |        499 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\services\serviceService.js                                            | JavaScript     |        201 |          2 |         49 |        252 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\services\whatsappService.js                                           | JavaScript     |         33 |          0 |          6 |         39 |
+| c:\Users\yousef\OneDrive\Desktop\barber_system\src\utils\appointmentNotificationPayloads.js                              | JavaScript     |         69 |          0 |         11 |         80 |
+| Total                                                                                                                    |                |     28,033 |         70 |      2,765 |     30,868 |
++--------------------------------------------------------------------------------------------------------------------------+----------------+------------+------------+------------+------------+
